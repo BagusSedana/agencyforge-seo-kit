@@ -1,0 +1,12 @@
+{
+  "name": "agencyforge-seo-kit",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AgencyForge ID — Live Website UX & Local SEO Auditor, Printable Client PDF Proposal Builder & 5-Stage AI Agency Prompt Pack (MIT, Zero Dependencies).",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "audit": "node src/cli/audit-cli.mjs https://bagussedana.github.io --brand \"Bagus Sedana Studio\" --city \"Bali\""
+  },
+  "license": "MIT"
+}
